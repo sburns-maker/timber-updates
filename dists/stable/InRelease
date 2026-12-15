@@ -1,0 +1,33 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: Timber OS
+Label: Timber OS stable
+Suite: stable
+Codename: stable
+Architectures: amd64
+Components: main
+Date: Tue, 15 Dec 2026 19:16:41 GMT
+Valid-Until: Tue, 29 Dec 2026 19:16:41 GMT
+SHA256:
+ f609ff3208f63cd44d1a4a073a91e59b288f13f3479cbc8e8034a620df72b940             1996 main/binary-amd64/Packages
+ d406d460e9ae072b5333530281ca12168e42bdf7b98f3796f9643cf7563c9455              902 main/binary-amd64/Packages.gz
+SHA512:
+ 190a715f10040a2e502821a05dadf9839fb2d33ac218881b7f829768b8cd82385ca2599a29115b188c0d5274108b860cf390b4c736e7157ecfbf00c63691cf9c             1996 main/binary-amd64/Packages
+ 1c1e72a36c5c2fe2ba1c9abd99adf4f1d21aef33a754c7a9cebcacd813a343872bfab4375bdc97d67f3926a42ebb303986d5bf82c9efecc2ac6670d2ee87ea04              902 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEEjxUsv/zZEZ5c+D3I3g4GQ0rDgGYFAmshkhkACgkQ3g4GQ0rD
+gGYsZw/+POnZxkXPSkO7d4LSKcSwp0ObHfmMJaQU+swjs5dE+CKUT0qHWQfz/Rsh
+UWJN5GXGBsvCBEtj8WtSzS7browBE66gE7U4xUyrq76Cu5zL8HFk18Ko+xH+0Gdc
+3Qh4o0y1dGOeNXAvUjAfbfGt1u4WWc+7r9x1XbY+rAdtCmKoLego6fpX8pHj2RWQ
+8rB8CA/fCR3bX7RLfHaLJtuT+f4/myxGM+CLbAXeFnQjhDGFb6WWPC/gs3qYb1JM
+FoC12RAjwNRg+g5A+/mtZT8mYfTiQ/YOCAdNquIVCwplXAUbNzDuX/0i63XNouiF
+Q56DPpSvAps3KmHulSOmcqCl7IKRuimDs8nnfoGmlFVOUzILqe+Tew2nte02f7s8
+PEEEnnBXj8AVXD00tI8qtl5gQ9GL7PrSNH61mNF8TlYxT+hsa0LS63nj9vUaEDKj
+c7DlvQzysofcHZJhoq7D2F8f1qOKqXqtIrelPkav9XCdYE1Yv+tjCw9wvOcaVh3E
+pZgUtSpRn213X/Zo1KLeWxWQgMxnYaAmScyz6eEwRBJhDPO1N2cjwWPh+W4YLigQ
+fsWvg50nQs87WX/MRr+9HHci7120xsAQqco4EF82dGDkmNuiJPVPqKaYBzLnX8sR
+uNrxgK8AcyWtMikgfsmI/z0a2HgvksR5m1NUVkMPE8jq24EUpyM=
+=uLkD
+-----END PGP SIGNATURE-----
