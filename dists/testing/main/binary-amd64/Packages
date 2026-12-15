@@ -1,0 +1,47 @@
+Package: tess-os-shell
+Version: 0.2.1
+Architecture: amd64
+Maintainer: TESS OS maintainers
+Section: utils
+Priority: optional
+Depends: libc6, libgcc-s1, libgtk-3-0t64, libwebkit2gtk-4.1-0, libjavascriptcoregtk-4.1-0, libglib2.0-0t64, libglib2.0-bin, libgdk-pixbuf-2.0-0, libcairo2, libsoup-3.0-0, libpango-1.0-0, libatk1.0-0t64, libgtk-3-bin, pkexec, polkitd, xdg-utils, xdg-user-dirs, python3-gi, gir1.2-gtk-3.0
+Description: TESS OS application launcher and control center
+Filename: pool/testing/tess-os-shell_0.2.1_amd64.deb
+Size: 1310676
+SHA256: 0981f6504fed24b825ecbfe5980572744c4d9e085af8fcd64702874db9030af9
+
+Package: timber-os-base
+Version: 0.8.1
+Architecture: all
+Maintainer: Timber OS maintainers
+Section: admin
+Priority: optional
+Depends: ca-certificates, debian-archive-keyring, squashfs-tools, dosfstools, e2fsprogs, xdg-user-dirs, systemd-timesyncd | time-daemon, curl, zstd, console-setup, unattended-upgrades, gpg
+Description: Timber OS release identity and installed-system dependencies
+Filename: pool/testing/timber-os-base_0.8.1_all.deb
+Size: 2836
+SHA256: 148904cd086caa1c69f0ebfd7f088a0676a173a18ecd7f9656a238196855f369
+
+Package: tree-store-catalog
+Version: 1.0.0
+Architecture: all
+Maintainer: Timber OS maintainers
+Section: admin
+Priority: optional
+Description: Signed application catalog and allowlist for Tree Store
+Filename: pool/testing/tree-store-catalog_1.0.0_all.deb
+Size: 1446
+SHA256: da50e72c5eb28f3d1d31cd3a0ce1f4703e75438065ac8fdb03c0393e0a945ca1
+
+Package: tree-store
+Version: 0.2.0
+Architecture: all
+Maintainer: Timber OS maintainers
+Section: admin
+Priority: optional
+Depends: tree-store-catalog (>= 1.0.0), python3, python3-gi, gir1.2-gtk-3.0, adwaita-icon-theme, librsvg2-common, sudo, xterm, ca-certificates, debian-archive-keyring
+Recommends: papirus-icon-theme
+Description: Timber OS marketplace for Debian applications
+Filename: pool/testing/tree-store_0.2.0_all.deb
+Size: 5588
+SHA256: d4dcdf439226caa9fc956e4bfde46dd1d718de827413f2849da24d0640c6655c
