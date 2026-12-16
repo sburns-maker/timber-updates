@@ -22,6 +22,18 @@ Filename: pool/testing/tess-os-shell_0.2.2_amd64.deb
 Size: 1313740
 SHA256: 4e61403606f13428aef8c0c426733c00ea55199ecedef17cf9dcf4e931007d16
 
+Package: tess-os-shell
+Version: 0.2.4
+Architecture: amd64
+Maintainer: TESS OS maintainers
+Section: utils
+Priority: optional
+Depends: libc6, libgcc-s1, libgtk-3-0t64, libwebkit2gtk-4.1-0, libjavascriptcoregtk-4.1-0, libglib2.0-0t64, libglib2.0-bin, libgdk-pixbuf-2.0-0, libcairo2, libsoup-3.0-0, libpango-1.0-0, libatk1.0-0t64, libgtk-3-bin, pkexec, polkitd, xdg-utils, xdg-user-dirs, python3-gi, gir1.2-gtk-3.0, python3-apt
+Description: TESS OS application launcher and control center
+Filename: pool/testing/tess-os-shell_0.2.4_amd64.deb
+Size: 1337276
+SHA256: c26a87b6efc1869f5c24fb615988c2519e1bb313287ed06f157e9b747691b4e7
+
 Package: timber-os-base
 Version: 0.8.1
 Architecture: all
