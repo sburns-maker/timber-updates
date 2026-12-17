@@ -75,6 +75,25 @@ Filename: pool/testing/timber-os-base_1.0-2_all.deb
 Size: 4870
 SHA256: 5f8e0a22233ecf48e558a55681cbc004c1b88fccd2ec5b76323a258f1bfe133f
 
+Package: timber-os-base
+Version: 1.0-3
+Architecture: all
+Maintainer: Timber OS maintainers
+Section: admin
+Priority: optional
+Pre-Depends: tess-os-shell (>= 0.2.5)
+Depends: nano, dialog, light-locker, plymouth, plymouth-themes, plymouth-label, ca-certificates, debian-archive-keyring, squashfs-tools, dosfstools, e2fsprogs, xdg-user-dirs, systemd-timesyncd | time-daemon, curl, zstd, console-setup, unattended-upgrades, gpg
+Description: Timber OS 1.0 Aspen
+ Aspen brings a persistent Timber desktop, graphical release discovery and recovery,
+ a branded Plymouth startup/unlock/shutdown splash, and a 120-application Tree Store
+ with collections and graphical package actions.
+ Optional local voice is available separately. The upgrade keeps user files, apps
+ and preferences.
+ Restart after installation to start the Aspen session.
+Filename: pool/testing/timber-os-base_1.0-3_all.deb
+Size: 8292
+SHA256: b4fb8e7dbcaf77ad64eb53484c50841f9f722acbbaa07546c2f5025541b9a03f
+
 Package: timber-voice
 Version: 0.1.0
 Architecture: all
@@ -109,6 +128,18 @@ Filename: pool/testing/tree-store-catalog_1.1.0_all.deb
 Size: 27214
 SHA256: 0e29e5a269ebf027576ece854ce368cb0144bb0a2383fd9844edefa5111f4fd6
 
+Package: tree-store-catalog
+Version: 1.1.1
+Architecture: all
+Maintainer: Timber OS maintainers
+Section: admin
+Priority: optional
+Description: Signed application catalog and allowlist for Tree Store
+Breaks: tree-store (<< 0.4.0)
+Filename: pool/testing/tree-store-catalog_1.1.1_all.deb
+Size: 27222
+SHA256: f566076b3a8d3f07a77f0fbe54cdd22ed26cc8ec746c9ef4a117f49799605f5f
+
 Package: tree-store
 Version: 0.2.0
 Architecture: all
@@ -135,3 +166,17 @@ Description: Timber OS marketplace for Debian applications
 Filename: pool/testing/tree-store_0.4.1_all.deb
 Size: 12402
 SHA256: 59ed9ecbe6006e3e1965173be847f360ec1dc7c467d890ca1120b3aa5d21fc05
+
+Package: tree-store
+Version: 0.4.2
+Architecture: all
+Maintainer: Timber OS maintainers
+Section: admin
+Priority: optional
+Depends: timber-os-base (>= 1.0), tree-store-catalog (>= 1.1.1), python3, python3-gi, gir1.2-gtk-3.0, adwaita-icon-theme, librsvg2-common, pkexec, polkitd, ca-certificates, debian-archive-keyring
+Breaks: tess-os-shell (<< 0.2.3)
+Recommends: papirus-icon-theme
+Description: Timber OS marketplace for Debian applications
+Filename: pool/testing/tree-store_0.4.2_all.deb
+Size: 12414
+SHA256: b79dddbe569a00ec93411842ba446308bad6449c2019c89963f3f002d3f4a09f
