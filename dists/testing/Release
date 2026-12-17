@@ -4,11 +4,11 @@ Suite: testing
 Codename: testing
 Architectures: amd64
 Components: main
-Date: Thu, 17 Dec 2026 11:38:34 GMT
-Valid-Until: Thu, 31 Dec 2026 11:38:34 GMT
+Date: Thu, 17 Dec 2026 14:01:35 GMT
+Valid-Until: Thu, 31 Dec 2026 14:01:35 GMT
 SHA256:
- 7da9a1c9fd3fc41faba2c43eda3c0d7e3c2067aec5c5c711f19731c4beb5c5c6             7897 main/binary-amd64/Packages
- 456eb529cd4f58983e960b89a46a142dd775d4f2dfa96f2eafb474d936fa0f01             1901 main/binary-amd64/Packages.gz
+ b79fe64cd6f0c5bba8c3f81636d9bc6f4b4eb57101368fa97c9b87032c0b3433             8865 main/binary-amd64/Packages
+ 337a5eb7eda10afee42612eefd5fa40ba5cbd177a919d3e883074b191c0e32ae             1961 main/binary-amd64/Packages.gz
 SHA512:
- 554ec5336170f4e104b41370e05de1c081397988fae2134e4fc7e9844e71da75dc6a3bc330bf246a3e909c6c9c055d868473a6643d8574defa352b4f296475a1             7897 main/binary-amd64/Packages
- 6bbe2f0acf16d99fab4ccf12fde5c9e47eca0be5cc4bc45de6d23ee995e842bbcbf2321a6c32ff8f3c0f5a760ed7594a61429fe69e530626dce25f5c4dd6895c             1901 main/binary-amd64/Packages.gz
+ 20ef5dc5e4c95a6c4273004c2114429360ee27484800cdafbdf33fd0b91d55e0477643f824b932dd06cee83211a834395b1f34c76355ff52b02d89dfb7d9d189             8865 main/binary-amd64/Packages
+ a5d326b872f7bf259ebcc3814a57ab6b016e55eb3c81ccba8e3aaa9f246b87f2e944b5156d55d2e9ea577a22643c784f91383597a7424cae9f123f6cd81e9e51             1961 main/binary-amd64/Packages.gz

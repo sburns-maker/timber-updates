@@ -94,6 +94,25 @@ Filename: pool/testing/timber-os-base_1.0-3_all.deb
 Size: 8292
 SHA256: b4fb8e7dbcaf77ad64eb53484c50841f9f722acbbaa07546c2f5025541b9a03f
 
+Package: timber-os-base
+Version: 1.0-4
+Architecture: all
+Maintainer: Timber OS maintainers
+Section: admin
+Priority: optional
+Pre-Depends: tess-os-shell (>= 0.2.5)
+Depends: nano, dialog, light-locker, plymouth, plymouth-themes, plymouth-label, ca-certificates, debian-archive-keyring, squashfs-tools, dosfstools, e2fsprogs, xdg-user-dirs, systemd-timesyncd | time-daemon, curl, zstd, console-setup, unattended-upgrades, gpg
+Description: Timber OS 1.0 Aspen
+ Aspen brings a persistent Timber desktop, graphical release discovery and recovery,
+ a branded Plymouth startup/unlock/shutdown splash, and a 120-application Tree Store
+ with collections and graphical package actions.
+ Optional local voice is available separately. The upgrade keeps user files, apps
+ and preferences.
+ Restart after installation to start the Aspen session.
+Filename: pool/testing/timber-os-base_1.0-4_all.deb
+Size: 8332
+SHA256: b4201cbfaa6bd3ad5a5f11068dcaee0c47e52e036fe2ed283b1d3a09408b778b
+
 Package: timber-voice
 Version: 0.1.0
 Architecture: all
