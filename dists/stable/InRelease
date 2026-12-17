@@ -7,8 +7,8 @@ Suite: stable
 Codename: stable
 Architectures: amd64
 Components: main
-Date: Wed, 16 Dec 2026 22:26:15 GMT
-Valid-Until: Wed, 30 Dec 2026 22:26:15 GMT
+Date: Thu, 17 Dec 2026 11:18:19 GMT
+Valid-Until: Thu, 31 Dec 2026 11:18:19 GMT
 SHA256:
  2e99419412b080d6ec4cdbe3702a639e9449de34507ea75878dc65ed88fc7da3             4737 main/binary-amd64/Packages
  04d7473d9e61da480acdb001cdcc3c2daf0a9c1bbe0ec9096c0ac5a1ecbd68f6             1501 main/binary-amd64/Packages.gz
@@ -17,17 +17,17 @@ SHA512:
  f5c8c1e6dbf243a2f8b2288eb36d3d0f2819e44a260e9d20e75b97e9f0c5a705216dff71a96f219c1ccbd71ba3be8d83a3f2dbf7eda5591bb3f03725723ed54e             1501 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCAAdFiEEjxUsv/zZEZ5c+D3I3g4GQ0rDgGYFAmsjEAcACgkQ3g4GQ0rD
-gGamEQ/9G7PX2JPKMtOrH9ft4/xcoip2GfZUib+oH8eg/WqeahghLwZG5sPhR8GQ
-XV3gOZLVp/VTuAsIgEWiu9dKVPa3twddAdrrE9SKNp/DYIE/6BSLFW5yVfexrp60
-lLjNffyxVCedVvsqWzp7XGHFgLIgguJsv1qNqmk5b5ovRlMsYvvlNkO8r0qvL2VW
-HEDhtshmNLjoxaQKtLZXnowzC8PmZpPuUnaHFvrPuBb4RlLHEkcMSEcarZBcW2gx
-TjfkpOzC017IE51ZksiUqTxTAFtRN5+hezosTPeQbuK12QCvntJiuCc5hZY3OiA6
-kzcRormydzlqhWnV2ELQ0xBepkXF6N7oWGALQmyJ52nZUNLaJeQbNQ6oeh/zHGIO
-gMiblhrpiZWYpePGGQFhAUolRXa79M8pT5R0g0WN89jfFo1NT7WKuGmY2Uw/6muh
-Mbq6tj3uqyTlGoZv4a9/FU1ayN8iBJtTpW9xc7nK3QR5RZz48uvv0wk5/h38MoRK
-ve/lw7EYQpRt0ThfGFNlXbBlBhVnuydzi7EtOxXoyT7PczdpAopk8PpZ7/g+tSo9
-mluApHbekjwiGFoTTLS8mF3/uSKRa7us5nPrZiV1/i2eLjnWVlsI0tSM7jtEaZKs
-/ZNDbqJvQZrVxAPAtFbrWjpIRXsRhXk1uQXm5z6DMv1Pb9qeork=
-=SnK9
+iQIzBAEBCAAdFiEEjxUsv/zZEZ5c+D3I3g4GQ0rDgGYFAmsjxPsACgkQ3g4GQ0rD
+gGbZ5A/+MPN9vWMn0RUV6TwylGDa2UdETdgP6Q8WU6LVE1CcVfYQNNXVWjV/8UN8
+edwmI3+Ns6wgUh1v7aS8aQzs02KxvRxejajkXkg3K38fbr0MhLyJo4jzYrWKzQRk
+ZhRml5Yep4pY2itwaFkMRKSwkBtLoECUK9o6aLqXuJegj8gcJArrYxDorvyeRAO4
+DWn7wZO5rsgtC0Ek0ZlMApVTjEyov2ChxCrAq9N6FcUCHdCK5VnUTfpzUmOACGvB
+HlxTZ80I/uBDEG1T3A4xaYNIXBbvMEYguf38HCdSi4Igwu54YyiN0gmqEHZnmOtq
+8GZyuF8RfQa0E1k87vf5wIOAob7EEy3nNKlQMwU4202HQDPmR1wEJ+gh+v6Q/PDU
+xqJbVeaHd3bf9WLYuv9Mq/4d7KMMYkHiHIraR2FTKpUqfOTYis2Jhxvt/Y6MUk2X
+BHOgDSSoQO0k1Kz0vuwUenuwXpAn+GM+VknmcsQm6kaRvRktNSB9pd7j+zsPapSn
+wnYiGPzT0/ywmDjsoE9ysu4kDAUIQNbLQPAnz+h+KG71wFymVmitNNXyOeHIDgdk
+s5hHuwreGDEK/R5s6sNRz4fcmIQw9/pLfIDxG0fq2vhifl4oRVkKwhiA9KwXHPM6
+19nwBL9pXFGbTJ7B5hmk2mWapiftaYzE7Nr//cnBVFDHWGYkmEI=
+=dhPj
 -----END PGP SIGNATURE-----
